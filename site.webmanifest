@@ -1,0 +1,12 @@
+{
+  "name": "Inwardness A.P.S.",
+  "short_name": "Inwardness",
+  "lang": "it",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1b3f5c",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}

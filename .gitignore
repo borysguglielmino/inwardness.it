@@ -1,0 +1,10 @@
+# File del sistema operativo e degli editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
+# Mai pubblicare documenti di lavoro
+*.pdf
+*.zip
+.env
